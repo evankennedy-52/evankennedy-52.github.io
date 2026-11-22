@@ -58,7 +58,7 @@ I lead and organize **food recovery efforts at UMD**, work that keeps me connect
 
 **Libraries:** pandas, NumPy, scikit-learn, PyTorch, tidyverse, ggplot2
 
-**Tools:** Git, Docker, Linux, SQL, Jupyter Notebooks, AWS, ClearML, Excel
+**Tools:** Git, Docker, Linux, SQL, Jupyter Notebooks, AWS, ClearML, Microsoft Excel
 
 ## 📫 Connect With Me
 
