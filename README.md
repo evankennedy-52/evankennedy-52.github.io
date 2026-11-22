@@ -1,6 +1,6 @@
 # Hi, I'm Evan Kennedy 😁👋
 
-**Data scientist and machine learning engineer focused on interdisciplinary problems for tangible impact.**
+**Data scientist and machine learning engineer focused on interdisciplinary problems of social value.**
 
 I'm a Computer Science graduate and Applied Machine Learning master's student at the **University of Maryland, College Park**. I build practical, data-driven tools that put machine learning to work for real people and communities. Recent examples include small-farm yield planning and pest-risk prediction. Outside of code, I lead and organize **food recovery efforts on campus**, since the problems I work on are ones I care about beyond the classroom too.
 
