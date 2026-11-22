@@ -1,10 +1,10 @@
 # Hi, I'm Evan Kennedy 😁👋
 
-**Data scientist and machine learning engineer focused on agriculture and food systems.**
+**Data scientist and machine learning engineer focused on interdisciplinary problems for tangible impact.**
 
-I'm a Computer Science graduate and Applied Machine Learning master's student at the **University of Maryland, College Park**. I build practical, data-driven tools that help the people who grow and move food, from small-farm yield planning to pest-risk prediction. Outside of code, I lead and organize **food recovery efforts on campus**, since the problems I work on are ones I care about beyond the classroom too.
+I'm a Computer Science graduate and Applied Machine Learning master's student at the **University of Maryland, College Park**. I build practical, data-driven tools that put machine learning to work for real people and communities. Recent examples include small-farm yield planning and pest-risk prediction. Outside of code, I lead and organize **food recovery efforts on campus**, since the problems I work on are ones I care about beyond the classroom too.
 
-I'm looking for **data science / ML roles in agriculture, food systems, and sustainability**, and I'm also open to general data science and ML positions.
+I'm looking for **data science and ML roles with real impact**, where I can apply these skills to problems that matter. My project work has centered on agriculture and food systems, but I'm excited about any mission-driven team using data to make a difference.
 
 ## 🔬 Featured Projects
 
