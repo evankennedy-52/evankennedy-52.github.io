@@ -8,6 +8,16 @@ I'm looking for **data science and ML roles with real impact**, where I can appl
 
 ## 🔬 Featured Projects
 
+### 🐝 [Pipeline for a Regionally Curated Varroa Infestation Predictor](https://github.com/evankennedy-52/Varroa-Infestation-Prediction)
+*Python · XGBoost · Optuna · Docker · ClearML*
+
+Varroa mites are among the biggest threats to honey bee colonies. I built a **containerized, configurable ML pipeline** that lets a beekeeper supply their own apiary data and get a model and infestation-risk predictions tailored to their region.
+- Three-stage pipeline (data processing → model fitting → prediction), run with a single Docker Compose command
+- Hyperparameter tuning with Optuna, with experiment tracking in ClearML
+- Designed so models train on geographically similar apiaries, improving computational efficiency and convergence
+- Reached ~95% prediction accuracy on the included Austrian example data
+- Written for non-technical users, with documented data formats and config files
+
 ### 🌽 [Building a Management Aid for Small Farms](https://github.com/evankennedy-52/Portfolio/tree/main/[2025]%20Farm%20Yield%20Prediction%20Tool%20Tutorial)
 *Python · pandas · scikit-learn · matplotlib / seaborn · Jupyter*
 
@@ -26,17 +36,7 @@ Farmers often hesitate to adopt no-till, cover crops, and crop rotation because 
 - **Finding:** the practices had little predictive power over yield, and no strong yield penalty showed up for sustainable methods. Weather and other conditions mattered far more
 - Wrote a plain-language memo for farmers, policymakers, and the public alongside the technical notebook
 
-### 🐝 [Pipeline for a Regionally Curated Varroa Infestation Predictor](https://github.com/evankennedy-52/Varroa-Infestation-Prediction)
-*Python · XGBoost · Optuna · Docker · ClearML*
-
-Varroa mites are among the biggest threats to honey bee colonies. I built a **containerized, configurable ML pipeline** that lets a beekeeper supply their own apiary data and get a model and infestation-risk predictions tailored to their region.
-- Three-stage pipeline (data processing → model fitting → prediction), run with a single Docker Compose command
-- Hyperparameter tuning with Optuna, with experiment tracking in ClearML
-- Designed so models train on geographically similar apiaries, improving computational efficiency and convergence
-- Reached ~95% prediction accuracy on the included Austrian example data
-- Written for non-technical users, with documented data formats and config files
-
-## 🥬 Beyond the Code
+## 🥬 Non-Technical Experience
 
 I lead and organize **food recovery efforts at UMD**, work that keeps me connected to how food moves through a system and where it gets lost. Details are on my [resume](https://github.com/evankennedy-52/evankennedy-52.github.io/blob/main/assets/Resume%20-%20evankennedy52.pdf).
 
