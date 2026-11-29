@@ -6,7 +6,7 @@ I'm a Computer Science graduate and Applied Machine Learning master's student at
 
 I'm looking for **data science and ML roles with real impact**, where I can apply these skills to problems that matter. My project work has centered on agriculture and food systems, but I'm excited about any mission-driven team using data to make a difference.
 
-## 🖥️ Featured Projects
+## 📝 Featured Projects
 
 ### 🐝 [Pipeline for a Regionally Curated Varroa Infestation Predictor](https://github.com/evankennedy-52/Varroa-Infestation-Prediction)
 *Python · XGBoost · Optuna · Docker · ClearML*
